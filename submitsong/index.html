@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<!--Emma Graham -->
+<html lang="en">
+	<head>
+  		<meta charset="UTF-8">
+  		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+  		<title>My Music Journal</title>
+  		<link rel="stylesheet" href="../styles/main.css">
+		<link rel="stylesheet" href="styles/print.css" media="print">
+
+		<style>
+  			main {
+    			display: block;
+    			margin: 0 auto;
+  			}		
+
+  			main section {
+    			max-width: 500px;
+    			margin: 2rem auto;
+  			}
+		</style>
+	</head>
+
+	<body>
+  		<header>
+    		<h1>Submit a Song</h1>
+    		<p>Share a song recommendation. If I like it, it may end up on this site!</p>
+  		</header>
+
+  		<nav>
+    		<ul>
+      			<li><a href="../index.html">Home</a></li>
+      			<li><a href="../journal/index.html">Journal</a></li>
+      			<li><a href="../favorites/index.html">Favorites</a></li>
+      			<li><a href="#" id="current">Submit a Song</a></li>
+    		</ul>
+  		</nav>
+
+		<main>
+			<section>
+				<h2>Song Submission Form</h2>
+				<form action="../confirmation/index.html" method="get">
+    				<label>Song Title:
+        				<input type="text" name="song-title" required autofocus>
+    				</label><br><br>
+
+    				<label>Artist Name:
+        				<input type="text" name="artist-name" required>
+    				</label><br><br>
+
+    				<label>Your Name:
+        				<input type="text" name="submitter-name" required>
+    				</label><br><br>
+
+    				<label>Email:
+        				<input type="email" name="email" required>
+    				</label><br><br>
+
+    				<label>Genre:
+        				<input type="text" name="genre">
+    				</label><br><br>
+
+    				<label>Why do you recommend this song?<br>
+        				<textarea name="reason" required></textarea>
+    				</label><br><br>
+
+    			<button type="submit">Submit Song</button>
+				</form>
+			</section>
+		</main>
+		  <footer>
+    		<p>&copy; 2025 My Music Journal | Designed by Emma Graham | 
+      		<a href="mailto:youremail@example.com">Contact Me</a></p>
+  	</footer>
+	</body>
+</html>

@@ -1,0 +1,89 @@
+
+@media print {
+
+    html {
+        background: white;
+        background-image: none;
+    }
+
+    body {
+        background: white;
+        color: black;
+        width: 100%;
+        max-width: 100%;
+        margin: 0;
+        padding: 0;
+        box-shadow: none;
+    }
+
+    header {
+        background: none;
+        background-image: none;
+        padding: 0;
+        margin-bottom: 10px;
+        border-radius: 0;
+    }
+
+    header h1 {
+        color: black;
+    }
+
+    nav {
+        display: none;
+    }
+
+    main section {
+        background: white;
+        border: 1px solid black;
+        box-shadow: none;
+        padding: 15px;
+        margin-bottom: 12px;
+        page-break-inside: avoid;
+    }
+
+    h1, h2, h3 {
+        color: black;
+        page-break-after: avoid;
+    }
+
+    p, li, label, input, textarea {
+        font-size: 12pt;
+    }
+
+    section img {
+        max-width: 250px;
+        width: 40%;
+        height: auto;
+        float: none;
+        margin: 10px auto;
+        display: block;
+        page-break-inside: avoid;
+    }
+
+    form {
+        border: 1px solid black;
+        padding: 10px;
+        background: none;
+    }
+
+    button {
+        display: none;
+    }
+
+    table {
+        border: 1px solid black;
+        border-collapse: collapse;
+        width: 100%;
+        font-size: 11pt;
+    }
+
+    table th,
+    table td {
+        border: 1px solid black;
+        padding: 6px;
+    }
+
+    footer {
+        display: none;
+    }
+}
